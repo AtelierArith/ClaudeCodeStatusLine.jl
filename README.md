@@ -51,4 +51,4 @@ Claude Code が stdin に渡す JSON を、手元で与えて確認できます�
 ```sh
 echo '{"model":{"display_name":"Opus 5.5"},"workspace":{"current_dir":"/tmp/proj"}}' | ~/.julia/bin/statusline
 ```
-# ClaudeCodeStatusLine.jl
+
